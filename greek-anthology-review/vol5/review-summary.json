@@ -1,0 +1,1801 @@
+{
+  "volume": 5,
+  "label": "Loeb Greek Anthology, Volume V",
+  "counts": {
+    "pass": 122,
+    "review": 77
+  },
+  "spreads": [
+    {
+      "page": 2,
+      "status": "pass",
+      "label": "Book 13 · epigrams 1–3",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 3,
+      "issues": 0
+    },
+    {
+      "page": 4,
+      "status": "pass",
+      "label": "Book 13 · epigrams 4–6",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 6,
+      "status": "pass",
+      "label": "Book 13 · epigrams 7–10",
+      "fragments": 4,
+      "notes": 4,
+      "corrections": 3,
+      "issues": 0
+    },
+    {
+      "page": 8,
+      "status": "pass",
+      "label": "Book 13 · epigrams 11–14",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 10,
+      "status": "pass",
+      "label": "Book 13 · epigrams 14–18",
+      "fragments": 5,
+      "notes": 3,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 12,
+      "status": "review",
+      "label": "Book 13 · epigrams 18–20",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 5,
+      "issues": 3
+    },
+    {
+      "page": 14,
+      "status": "review",
+      "label": "Book 13 · epigrams 21–22",
+      "fragments": 2,
+      "notes": 5,
+      "corrections": 2,
+      "issues": 3
+    },
+    {
+      "page": 16,
+      "status": "review",
+      "label": "Book 13 · epigrams 23–25",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 5,
+      "issues": 3
+    },
+    {
+      "page": 18,
+      "status": "review",
+      "label": "Book 13 · epigrams 26–27a",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 2,
+      "issues": 8
+    },
+    {
+      "page": 20,
+      "status": "review",
+      "label": "Book 13 · epigrams 28–29",
+      "fragments": 2,
+      "notes": 3,
+      "corrections": 0,
+      "issues": 1
+    },
+    {
+      "page": 22,
+      "status": "pass",
+      "label": "Book 13 · epigrams 30–31",
+      "fragments": 2,
+      "notes": 2,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 24,
+      "status": "review",
+      "label": "Front matter",
+      "fragments": 0,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 5
+    },
+    {
+      "page": 26,
+      "status": "review",
+      "label": "Book 14 · epigrams 1–2",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 1
+    },
+    {
+      "page": 28,
+      "status": "pass",
+      "label": "Book 14 · epigrams 3–4",
+      "fragments": 2,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 30,
+      "status": "review",
+      "label": "Book 14 · epigrams 5–9",
+      "fragments": 5,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 1
+    },
+    {
+      "page": 32,
+      "status": "pass",
+      "label": "Book 14 · epigrams 10–13",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 34,
+      "status": "review",
+      "label": "Book 14 · epigrams 13–17",
+      "fragments": 5,
+      "notes": 0,
+      "corrections": 4,
+      "issues": 3
+    },
+    {
+      "page": 36,
+      "status": "review",
+      "label": "Book 14 · epigrams 18–23",
+      "fragments": 6,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 3
+    },
+    {
+      "page": 38,
+      "status": "review",
+      "label": "Book 14 · epigrams 24–26",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 3
+    },
+    {
+      "page": 40,
+      "status": "pass",
+      "label": "Book 14 · epigrams 27–30",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 42,
+      "status": "review",
+      "label": "Book 14 · epigrams 31–34",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 2
+    },
+    {
+      "page": 44,
+      "status": "pass",
+      "label": "Book 14 · epigrams 35–39",
+      "fragments": 5,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 46,
+      "status": "review",
+      "label": "Book 14 · epigrams 40–44",
+      "fragments": 5,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 3
+    },
+    {
+      "page": 48,
+      "status": "review",
+      "label": "Book 14 · epigrams 44–48",
+      "fragments": 5,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 2
+    },
+    {
+      "page": 50,
+      "status": "pass",
+      "label": "Book 14 · epigrams 48–51",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 52,
+      "status": "review",
+      "label": "Book 14 · epigrams 52–55",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 2
+    },
+    {
+      "page": 54,
+      "status": "review",
+      "label": "Book 14 · epigrams 55–58",
+      "fragments": 4,
+      "notes": 3,
+      "corrections": 1,
+      "issues": 2
+    },
+    {
+      "page": 56,
+      "status": "pass",
+      "label": "Book 14 · epigrams 59–62",
+      "fragments": 4,
+      "notes": 4,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 58,
+      "status": "pass",
+      "label": "Book 14 · epigrams 63–66",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 60,
+      "status": "pass",
+      "label": "Book 14 · epigrams 66–70",
+      "fragments": 5,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 62,
+      "status": "pass",
+      "label": "Book 14 · epigrams 71–73",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 64,
+      "status": "review",
+      "label": "Book 14 · epigrams 74–77",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 4
+    },
+    {
+      "page": 66,
+      "status": "pass",
+      "label": "Book 14 · epigrams 78–82",
+      "fragments": 5,
+      "notes": 5,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 68,
+      "status": "review",
+      "label": "Book 14 · epigrams 83–87",
+      "fragments": 5,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 2
+    },
+    {
+      "page": 70,
+      "status": "review",
+      "label": "Book 14 · epigrams 88–91",
+      "fragments": 4,
+      "notes": 3,
+      "corrections": 0,
+      "issues": 3
+    },
+    {
+      "page": 72,
+      "status": "review",
+      "label": "Book 14 · epigrams 92–93",
+      "fragments": 2,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 1
+    },
+    {
+      "page": 74,
+      "status": "pass",
+      "label": "Book 14 · epigrams 94–97",
+      "fragments": 4,
+      "notes": 4,
+      "corrections": 3,
+      "issues": 0
+    },
+    {
+      "page": 76,
+      "status": "pass",
+      "label": "Book 14 · epigrams 98–101",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 3,
+      "issues": 0
+    },
+    {
+      "page": 78,
+      "status": "pass",
+      "label": "Book 14 · epigrams 102–105",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 80,
+      "status": "review",
+      "label": "Book 14 · epigrams 106–109a",
+      "fragments": 5,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 5
+    },
+    {
+      "page": 82,
+      "status": "review",
+      "label": "Book 14 · epigrams 110–114",
+      "fragments": 5,
+      "notes": 4,
+      "corrections": 1,
+      "issues": 1
+    },
+    {
+      "page": 84,
+      "status": "pass",
+      "label": "Book 14 · epigrams 114–117",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 86,
+      "status": "pass",
+      "label": "Book 14 · epigrams 117–119",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 88,
+      "status": "pass",
+      "label": "Book 14 · epigrams 120–121",
+      "fragments": 2,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 90,
+      "status": "pass",
+      "label": "Book 14 · epigrams 122–123",
+      "fragments": 2,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 92,
+      "status": "review",
+      "label": "Book 14 · epigrams 124–126",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 4
+    },
+    {
+      "page": 94,
+      "status": "pass",
+      "label": "Book 14 · epigrams 126–129",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 96,
+      "status": "pass",
+      "label": "Book 14 · epigrams 130–133",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 98,
+      "status": "review",
+      "label": "Book 14 · epigrams 133–136",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 3,
+      "issues": 1
+    },
+    {
+      "page": 100,
+      "status": "review",
+      "label": "Book 14 · epigrams 136–139",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 5
+    },
+    {
+      "page": 102,
+      "status": "pass",
+      "label": "Book 14 · epigrams 140–143",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 104,
+      "status": "review",
+      "label": "Book 14 · epigrams 144–147",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 5
+    },
+    {
+      "page": 106,
+      "status": "review",
+      "label": "Book 14 · epigrams 148–150",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 1,
+      "issues": 5
+    },
+    {
+      "page": 108,
+      "status": "pass",
+      "label": "Book 15 — introductory matter",
+      "fragments": 1,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 110,
+      "status": "review",
+      "label": "Book 15 · epigrams 1–3",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 4
+    },
+    {
+      "page": 112,
+      "status": "pass",
+      "label": "Book 15 · epigrams 4–6",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 4,
+      "issues": 0
+    },
+    {
+      "page": 114,
+      "status": "review",
+      "label": "Book 15 · epigrams 7–9",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 1,
+      "issues": 2
+    },
+    {
+      "page": 116,
+      "status": "pass",
+      "label": "Book 15 · epigrams 10–12",
+      "fragments": 3,
+      "notes": 3,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 118,
+      "status": "review",
+      "label": "Book 15 · epigrams 12–14",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 1,
+      "issues": 5
+    },
+    {
+      "page": 120,
+      "status": "review",
+      "label": "Book 15 · epigrams 15–17",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 1
+    },
+    {
+      "page": 122,
+      "status": "review",
+      "label": "Book 15 · epigrams 17–20",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 1
+    },
+    {
+      "page": 124,
+      "status": "review",
+      "label": "Book 15 · epigrams 21",
+      "fragments": 1,
+      "notes": 0,
+      "corrections": 2,
+      "issues": 4
+    },
+    {
+      "page": 126,
+      "status": "pass",
+      "label": "Book 15 · epigrams 22–23",
+      "fragments": 2,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 128,
+      "status": "pass",
+      "label": "Book 15 · epigrams 24",
+      "fragments": 1,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 130,
+      "status": "review",
+      "label": "Book 15 · epigrams 25",
+      "fragments": 1,
+      "notes": 9,
+      "corrections": 4,
+      "issues": 1
+    },
+    {
+      "page": 132,
+      "status": "review",
+      "label": "Book 15 · epigrams 26",
+      "fragments": 1,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 4
+    },
+    {
+      "page": 134,
+      "status": "review",
+      "label": "Book 15 · epigrams 27",
+      "fragments": 1,
+      "notes": 0,
+      "corrections": 3,
+      "issues": 4
+    },
+    {
+      "page": 136,
+      "status": "pass",
+      "label": "Book 15 · epigrams 28–30",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 138,
+      "status": "pass",
+      "label": "Book 15 · epigrams 30–32",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 140,
+      "status": "pass",
+      "label": "Book 15 · epigrams 33–34",
+      "fragments": 2,
+      "notes": 1,
+      "corrections": 5,
+      "issues": 0
+    },
+    {
+      "page": 142,
+      "status": "review",
+      "label": "Book 15 · epigrams 35–38",
+      "fragments": 4,
+      "notes": 3,
+      "corrections": 1,
+      "issues": 3
+    },
+    {
+      "page": 144,
+      "status": "review",
+      "label": "Book 15 · epigrams 39–40",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 8
+    },
+    {
+      "page": 146,
+      "status": "pass",
+      "label": "Book 15 · epigrams 40",
+      "fragments": 1,
+      "notes": 0,
+      "corrections": 6,
+      "issues": 0
+    },
+    {
+      "page": 148,
+      "status": "pass",
+      "label": "Book 15 · epigrams 40–43",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 3,
+      "issues": 0
+    },
+    {
+      "page": 150,
+      "status": "pass",
+      "label": "Book 15 · epigrams 43–46",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 152,
+      "status": "pass",
+      "label": "Book 15 · epigrams 46–49",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 154,
+      "status": "review",
+      "label": "Book 15 · epigrams 50–51",
+      "fragments": 2,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 1
+    },
+    {
+      "page": 156,
+      "status": "review",
+      "label": "Book 16 — introductory matter",
+      "fragments": 1,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 2
+    },
+    {
+      "page": 158,
+      "status": "review",
+      "label": "Book 16 · epigrams 1–3",
+      "fragments": 3,
+      "notes": 3,
+      "corrections": 0,
+      "issues": 6
+    },
+    {
+      "page": 160,
+      "status": "review",
+      "label": "Book 16 · epigrams 4–6a",
+      "fragments": 4,
+      "notes": 3,
+      "corrections": 4,
+      "issues": 1
+    },
+    {
+      "page": 162,
+      "status": "pass",
+      "label": "Book 16 · epigrams 6a–8",
+      "fragments": 3,
+      "notes": 4,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 164,
+      "status": "review",
+      "label": "Book 16 · epigrams 8–13",
+      "fragments": 5,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 2
+    },
+    {
+      "page": 166,
+      "status": "pass",
+      "label": "Book 16 · epigrams 14–15a",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 168,
+      "status": "pass",
+      "label": "Book 16 · epigrams 16–19a",
+      "fragments": 5,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 170,
+      "status": "review",
+      "label": "Book 16 · epigrams 19a–23",
+      "fragments": 5,
+      "notes": 1,
+      "corrections": 3,
+      "issues": 6
+    },
+    {
+      "page": 172,
+      "status": "pass",
+      "label": "Book 16 · epigrams 24–26a",
+      "fragments": 4,
+      "notes": 3,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 174,
+      "status": "review",
+      "label": "Book 16 · epigrams 26a–28",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 1,
+      "issues": 6
+    },
+    {
+      "page": 176,
+      "status": "pass",
+      "label": "Book 16 · epigrams 29–32",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 178,
+      "status": "review",
+      "label": "Book 16 · epigrams 32a–36",
+      "fragments": 5,
+      "notes": 3,
+      "corrections": 0,
+      "issues": 3
+    },
+    {
+      "page": 180,
+      "status": "pass",
+      "label": "Book 16 · epigrams 37–39",
+      "fragments": 3,
+      "notes": 5,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 182,
+      "status": "pass",
+      "label": "Book 16 · epigrams 40–42",
+      "fragments": 3,
+      "notes": 3,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 184,
+      "status": "pass",
+      "label": "Book 16 · epigrams 43–46",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 186,
+      "status": "pass",
+      "label": "Book 16 · epigrams 47–51",
+      "fragments": 5,
+      "notes": 3,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 188,
+      "status": "pass",
+      "label": "Book 16 · epigrams 52–54a",
+      "fragments": 4,
+      "notes": 3,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 190,
+      "status": "pass",
+      "label": "Book 16 · epigrams 55–59",
+      "fragments": 5,
+      "notes": 1,
+      "corrections": 3,
+      "issues": 0
+    },
+    {
+      "page": 192,
+      "status": "review",
+      "label": "Book 16 · epigrams 60–62",
+      "fragments": 3,
+      "notes": 4,
+      "corrections": 1,
+      "issues": 4
+    },
+    {
+      "page": 194,
+      "status": "review",
+      "label": "Book 16 · epigrams 63–66",
+      "fragments": 4,
+      "notes": 4,
+      "corrections": 0,
+      "issues": 1
+    },
+    {
+      "page": 196,
+      "status": "pass",
+      "label": "Book 16 · epigrams 67–72",
+      "fragments": 6,
+      "notes": 3,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 198,
+      "status": "pass",
+      "label": "Book 16 · epigrams 72–75",
+      "fragments": 4,
+      "notes": 5,
+      "corrections": 3,
+      "issues": 0
+    },
+    {
+      "page": 200,
+      "status": "pass",
+      "label": "Book 16 · epigrams 76–80",
+      "fragments": 5,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 202,
+      "status": "pass",
+      "label": "Book 16 · epigrams 81–85",
+      "fragments": 5,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 204,
+      "status": "pass",
+      "label": "Book 16 · epigrams 86–88",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 206,
+      "status": "pass",
+      "label": "Book 16 · epigrams 89–91",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 208,
+      "status": "pass",
+      "label": "Book 16 · epigrams 91–93",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 210,
+      "status": "pass",
+      "label": "Book 16 · epigrams 94–96",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 212,
+      "status": "pass",
+      "label": "Book 16 · epigrams 96–98",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 214,
+      "status": "review",
+      "label": "Book 16 · epigrams 99–101",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 1
+    },
+    {
+      "page": 216,
+      "status": "review",
+      "label": "Book 16 · epigrams 102–104",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 1,
+      "issues": 4
+    },
+    {
+      "page": 218,
+      "status": "pass",
+      "label": "Book 16 · epigrams 105–107",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 220,
+      "status": "pass",
+      "label": "Book 16 · epigrams 108–110",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 222,
+      "status": "review",
+      "label": "Book 16 · epigrams 111–113",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 1
+    },
+    {
+      "page": 224,
+      "status": "pass",
+      "label": "Book 16 · epigrams 114–117",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 226,
+      "status": "pass",
+      "label": "Book 16 · epigrams 118–120",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 228,
+      "status": "pass",
+      "label": "Book 16 · epigrams 121–124",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 230,
+      "status": "review",
+      "label": "Book 16 · epigrams 124–127",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 2
+    },
+    {
+      "page": 232,
+      "status": "pass",
+      "label": "Book 16 · epigrams 128–131",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 234,
+      "status": "pass",
+      "label": "Book 16 · epigrams 131–133",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 236,
+      "status": "pass",
+      "label": "Book 16 · epigrams 133–134",
+      "fragments": 2,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 238,
+      "status": "pass",
+      "label": "Book 16 · epigrams 135–137",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 240,
+      "status": "review",
+      "label": "Book 16 · epigrams 137–140",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 4
+    },
+    {
+      "page": 242,
+      "status": "pass",
+      "label": "Book 16 · epigrams 140–142",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 244,
+      "status": "pass",
+      "label": "Book 16 · epigrams 143–146",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 246,
+      "status": "pass",
+      "label": "Book 16 · epigrams 147–149",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 248,
+      "status": "pass",
+      "label": "Book 16 · epigrams 150–152",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 3,
+      "issues": 0
+    },
+    {
+      "page": 250,
+      "status": "pass",
+      "label": "Book 16 · epigrams 152–156",
+      "fragments": 5,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 252,
+      "status": "pass",
+      "label": "Book 16 · epigrams 157–160",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 254,
+      "status": "review",
+      "label": "Book 16 · epigrams 160–165",
+      "fragments": 6,
+      "notes": 2,
+      "corrections": 4,
+      "issues": 1
+    },
+    {
+      "page": 256,
+      "status": "pass",
+      "label": "Book 16 · epigrams 166–169",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 258,
+      "status": "pass",
+      "label": "Book 16 · epigrams 170–173",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 260,
+      "status": "pass",
+      "label": "Book 16 · epigrams 174–177",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 262,
+      "status": "pass",
+      "label": "Book 16 · epigrams 177–180",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 264,
+      "status": "pass",
+      "label": "Book 16 · epigrams 181–183",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 266,
+      "status": "review",
+      "label": "Book 16 · epigrams 183–186",
+      "fragments": 4,
+      "notes": 3,
+      "corrections": 2,
+      "issues": 2
+    },
+    {
+      "page": 268,
+      "status": "review",
+      "label": "Book 16 · epigrams 187–190",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 3
+    },
+    {
+      "page": 270,
+      "status": "review",
+      "label": "Book 16 · epigrams 191–194",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 1
+    },
+    {
+      "page": 272,
+      "status": "pass",
+      "label": "Book 16 · epigrams 195–196",
+      "fragments": 2,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 274,
+      "status": "pass",
+      "label": "Book 16 · epigrams 197–199",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 276,
+      "status": "pass",
+      "label": "Book 16 · epigrams 199–201",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 278,
+      "status": "pass",
+      "label": "Book 16 · epigrams 202–204",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 3,
+      "issues": 0
+    },
+    {
+      "page": 280,
+      "status": "pass",
+      "label": "Book 16 · epigrams 205–208",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 282,
+      "status": "pass",
+      "label": "Book 16 · epigrams 209–210",
+      "fragments": 2,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 284,
+      "status": "pass",
+      "label": "Book 16 · epigrams 211–213",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 286,
+      "status": "review",
+      "label": "Book 16 · epigrams 214–215",
+      "fragments": 2,
+      "notes": 0,
+      "corrections": 3,
+      "issues": 2
+    },
+    {
+      "page": 288,
+      "status": "review",
+      "label": "Book 16 · epigrams 216–219",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 4
+    },
+    {
+      "page": 290,
+      "status": "pass",
+      "label": "Book 16 · epigrams 220–221",
+      "fragments": 2,
+      "notes": 4,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 292,
+      "status": "pass",
+      "label": "Book 16 · epigrams 222–225",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 294,
+      "status": "pass",
+      "label": "Book 16 · epigrams 226–228",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 296,
+      "status": "pass",
+      "label": "Book 16 · epigrams 229–232",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 298,
+      "status": "review",
+      "label": "Book 16 · epigrams 233–235",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 2
+    },
+    {
+      "page": 300,
+      "status": "review",
+      "label": "Book 16 · epigrams 235–238",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 4
+    },
+    {
+      "page": 302,
+      "status": "pass",
+      "label": "Book 16 · epigrams 239–241",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 304,
+      "status": "review",
+      "label": "Book 16 · epigrams 241–244",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 3,
+      "issues": 4
+    },
+    {
+      "page": 306,
+      "status": "pass",
+      "label": "Book 16 · epigrams 244–247",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 308,
+      "status": "pass",
+      "label": "Book 16 · epigrams 248–251",
+      "fragments": 4,
+      "notes": 3,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 310,
+      "status": "review",
+      "label": "Book 16 · epigrams 252–255",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 1
+    },
+    {
+      "page": 312,
+      "status": "review",
+      "label": "Book 16 · epigrams 255–258",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 6
+    },
+    {
+      "page": 314,
+      "status": "review",
+      "label": "Book 16 · epigrams 259–262",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 5
+    },
+    {
+      "page": 316,
+      "status": "review",
+      "label": "Book 16 · epigrams 263–265",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 1
+    },
+    {
+      "page": 318,
+      "status": "review",
+      "label": "Book 16 · epigrams 265–267",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 1
+    },
+    {
+      "page": 320,
+      "status": "pass",
+      "label": "Book 16 · epigrams 268–271",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 322,
+      "status": "pass",
+      "label": "Book 16 · epigrams 272–274",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 324,
+      "status": "pass",
+      "label": "Book 16 · epigrams 275–276",
+      "fragments": 2,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 326,
+      "status": "pass",
+      "label": "Book 16 · epigrams 277–279",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 328,
+      "status": "pass",
+      "label": "Book 16 · epigrams 280–283",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 330,
+      "status": "pass",
+      "label": "Book 16 · epigrams 284–287",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 332,
+      "status": "review",
+      "label": "Book 16 · epigrams 288–290",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 5
+    },
+    {
+      "page": 334,
+      "status": "pass",
+      "label": "Book 16 · epigrams 290–293",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 336,
+      "status": "pass",
+      "label": "Book 16 · epigrams 294–296",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 338,
+      "status": "review",
+      "label": "Book 16 · epigrams 297–300",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 3,
+      "issues": 4
+    },
+    {
+      "page": 340,
+      "status": "pass",
+      "label": "Book 16 · epigrams 301–305",
+      "fragments": 5,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 342,
+      "status": "pass",
+      "label": "Book 16 · epigrams 305–307",
+      "fragments": 3,
+      "notes": 3,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 344,
+      "status": "pass",
+      "label": "Book 16 · epigrams 308–310",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 346,
+      "status": "pass",
+      "label": "Book 16 · epigrams 311–314",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 348,
+      "status": "pass",
+      "label": "Book 16 · epigrams 315–318",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 350,
+      "status": "pass",
+      "label": "Book 16 · epigrams 319–322",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 352,
+      "status": "pass",
+      "label": "Book 16 · epigrams 323–325",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 354,
+      "status": "pass",
+      "label": "Book 16 · epigrams 326–328",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 356,
+      "status": "pass",
+      "label": "Book 16 · epigrams 329–331",
+      "fragments": 3,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 358,
+      "status": "pass",
+      "label": "Book 16 · epigrams 332–333",
+      "fragments": 2,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 360,
+      "status": "review",
+      "label": "Book 16 · epigrams 334–336",
+      "fragments": 4,
+      "notes": 3,
+      "corrections": 2,
+      "issues": 6
+    },
+    {
+      "page": 362,
+      "status": "pass",
+      "label": "Book 16 · epigrams 336–339",
+      "fragments": 4,
+      "notes": 3,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 364,
+      "status": "pass",
+      "label": "Book 16 · epigrams 340–343",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 366,
+      "status": "pass",
+      "label": "Book 16 · epigrams 344–348",
+      "fragments": 5,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 368,
+      "status": "review",
+      "label": "Book 16 · epigrams 349–351",
+      "fragments": 3,
+      "notes": 2,
+      "corrections": 2,
+      "issues": 1
+    },
+    {
+      "page": 370,
+      "status": "pass",
+      "label": "Book 16 · epigrams 352–355",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 372,
+      "status": "pass",
+      "label": "Book 16 · epigrams 355–358",
+      "fragments": 4,
+      "notes": 3,
+      "corrections": 4,
+      "issues": 0
+    },
+    {
+      "page": 374,
+      "status": "pass",
+      "label": "Book 16 · epigrams 359–362",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 376,
+      "status": "pass",
+      "label": "Book 16 · epigrams 363–366",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 378,
+      "status": "pass",
+      "label": "Book 16 · epigrams 367–371",
+      "fragments": 5,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 380,
+      "status": "review",
+      "label": "Book 16 · epigrams 371–374",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 2
+    },
+    {
+      "page": 382,
+      "status": "pass",
+      "label": "Book 16 · epigrams 374–377",
+      "fragments": 4,
+      "notes": 1,
+      "corrections": 2,
+      "issues": 0
+    },
+    {
+      "page": 384,
+      "status": "pass",
+      "label": "Book 16 · epigrams 378–381",
+      "fragments": 4,
+      "notes": 2,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 386,
+      "status": "pass",
+      "label": "Book 16 · epigrams 382–385",
+      "fragments": 4,
+      "notes": 0,
+      "corrections": 1,
+      "issues": 0
+    },
+    {
+      "page": 388,
+      "status": "pass",
+      "label": "Book 16 · epigrams 386–388",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 0
+    },
+    {
+      "page": 390,
+      "status": "review",
+      "label": "Book 16 · epigrams 386–388",
+      "fragments": 3,
+      "notes": 1,
+      "corrections": 0,
+      "issues": 1
+    },
+    {
+      "page": 392,
+      "status": "review",
+      "label": "Front matter",
+      "fragments": 0,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 6
+    },
+    {
+      "page": 394,
+      "status": "review",
+      "label": "Front matter",
+      "fragments": 0,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 5
+    },
+    {
+      "page": 396,
+      "status": "review",
+      "label": "Front matter",
+      "fragments": 0,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 6
+    },
+    {
+      "page": 398,
+      "status": "review",
+      "label": "Front matter",
+      "fragments": 0,
+      "notes": 0,
+      "corrections": 0,
+      "issues": 8
+    }
+  ]
+}
