@@ -1,0 +1,336 @@
+[
+  {
+    "token": "μετ",
+    "classification": "valid_elision",
+    "page": 1447,
+    "scope": "main_text",
+    "column": "b",
+    "line": 8
+  },
+  {
+    "token": "κατ",
+    "classification": "valid_elision",
+    "page": 1448,
+    "scope": "main_text",
+    "column": "a",
+    "line": 25
+  },
+  {
+    "token": "νοιτ",
+    "classification": "valid_elision",
+    "page": 1450,
+    "scope": "main_text",
+    "column": "a",
+    "line": 25
+  },
+  {
+    "token": "μετ",
+    "classification": "valid_elision",
+    "page": 1450,
+    "scope": "main_text",
+    "column": "b",
+    "line": 27
+  },
+  {
+    "token": "μετ",
+    "classification": "valid_elision",
+    "page": 1450,
+    "scope": "main_text",
+    "column": "b",
+    "line": 28
+  },
+  {
+    "token": "μετ",
+    "classification": "valid_elision",
+    "page": 1450,
+    "scope": "main_text",
+    "column": "b",
+    "line": 29
+  },
+  {
+    "token": "μετ",
+    "classification": "valid_elision",
+    "page": 1450,
+    "scope": "main_text",
+    "column": "b",
+    "line": 31
+  },
+  {
+    "token": "μετ",
+    "classification": "valid_elision",
+    "page": 1450,
+    "scope": "main_text",
+    "column": "b",
+    "line": 31
+  },
+  {
+    "token": "ὥστ",
+    "classification": "valid_elision",
+    "page": 1451,
+    "scope": "main_text",
+    "column": "b",
+    "line": 23
+  },
+  {
+    "token": "μετ",
+    "classification": "valid_elision",
+    "page": 1451,
+    "scope": "main_text",
+    "column": "b",
+    "line": 35
+  },
+  {
+    "token": "οὔτ",
+    "classification": "valid_elision",
+    "page": 1451,
+    "scope": "main_text",
+    "column": "b",
+    "line": 35
+  },
+  {
+    "token": "οὔτ",
+    "classification": "valid_elision",
+    "page": 1451,
+    "scope": "main_text",
+    "column": "b",
+    "line": 35
+  },
+  {
+    "token": "μετ",
+    "classification": "valid_elision",
+    "page": 1452,
+    "scope": "main_text",
+    "column": "a",
+    "line": 17
+  },
+  {
+    "token": "πρατ",
+    "classification": "line_end_hyphenation",
+    "page": 1452,
+    "scope": "main_text",
+    "column": "a",
+    "line": 22
+  },
+  {
+    "token": "ταῦτ",
+    "classification": "valid_elision",
+    "page": 1452,
+    "scope": "main_text",
+    "column": "b",
+    "line": 9
+  },
+  {
+    "token": "ταῦτ",
+    "classification": "valid_elision",
+    "page": 1452,
+    "scope": "main_text",
+    "column": "b",
+    "line": 27
+  },
+  {
+    "token": "τοῦτ",
+    "classification": "valid_elision",
+    "page": 1452,
+    "scope": "main_text",
+    "column": "b",
+    "line": 37
+  },
+  {
+    "token": "κατ",
+    "classification": "valid_elision",
+    "page": 1453,
+    "scope": "main_text",
+    "column": "a",
+    "line": 34
+  },
+  {
+    "token": "κατ",
+    "classification": "valid_elision",
+    "page": 1453,
+    "scope": "main_text",
+    "column": "b",
+    "line": 18
+  },
+  {
+    "token": "κατ",
+    "classification": "valid_elision",
+    "page": 1454,
+    "scope": "main_text",
+    "column": "b",
+    "line": 16
+  },
+  {
+    "token": "τ",
+    "classification": "valid_elision",
+    "page": 1455,
+    "scope": "main_text",
+    "column": "a",
+    "line": 7
+  },
+  {
+    "token": "ἥκιστ",
+    "classification": "valid_elision",
+    "page": 1455,
+    "scope": "main_text",
+    "column": "a",
+    "line": 25
+  },
+  {
+    "token": "κατ",
+    "classification": "valid_elision",
+    "page": 1457,
+    "scope": "main_text",
+    "column": "a",
+    "line": 21
+  },
+  {
+    "token": "γλῶτ",
+    "classification": "line_end_hyphenation",
+    "page": 1457,
+    "scope": "main_text",
+    "column": "b",
+    "line": 4
+  },
+  {
+    "token": "μετ",
+    "classification": "valid_elision",
+    "page": 1457,
+    "scope": "apparatus",
+    "note": "app2"
+  },
+  {
+    "page": 1458,
+    "scope": "line",
+    "column": "a",
+    "line": 17,
+    "sic": "ἄσυ",
+    "corr": "ἄστυ",
+    "classification": "scan_confirmed_missing_tau_after_sigma"
+  },
+  {
+    "token": "γλωτ",
+    "classification": "line_end_hyphenation",
+    "page": 1458,
+    "scope": "main_text",
+    "column": "a",
+    "line": 30
+  },
+  {
+    "token": "τ",
+    "classification": "apparatus_letter_lemma",
+    "page": 1458,
+    "scope": "apparatus",
+    "note": "apparatus_block_1"
+  },
+  {
+    "token": "ἦτ",
+    "classification": "valid_elision",
+    "page": 1458,
+    "scope": "apparatus",
+    "note": "apparatus_block_2"
+  },
+  {
+    "token": "γλῶτ",
+    "classification": "line_end_hyphenation",
+    "page": 1459,
+    "scope": "main_text",
+    "column": "a",
+    "line": 9
+  },
+  {
+    "token": "τ",
+    "classification": "valid_elision",
+    "page": 1459,
+    "scope": "main_text",
+    "column": "a",
+    "line": 25
+  },
+  {
+    "token": "τοῦτ",
+    "classification": "valid_elision",
+    "page": 1459,
+    "scope": "main_text",
+    "column": "b",
+    "line": 28
+  },
+  {
+    "token": "γένοιτ",
+    "classification": "valid_elision",
+    "page": 1460,
+    "scope": "main_text",
+    "column": "b",
+    "line": 7
+  },
+  {
+    "token": "γλώτ",
+    "classification": "line_end_hyphenation",
+    "page": 1460,
+    "scope": "main_text",
+    "column": "b",
+    "line": 11
+  },
+  {
+    "token": "κατ",
+    "classification": "valid_elision",
+    "page": 1460,
+    "scope": "main_text",
+    "column": "b",
+    "line": 20
+  },
+  {
+    "token": "κατ",
+    "classification": "valid_elision",
+    "page": 1460,
+    "scope": "main_text",
+    "column": "b",
+    "line": 30
+  },
+  {
+    "token": "οὔτ",
+    "classification": "valid_elision",
+    "page": 1460,
+    "scope": "main_text",
+    "column": "b",
+    "line": 36
+  },
+  {
+    "token": "τότ",
+    "classification": "valid_elision",
+    "page": 1461,
+    "scope": "main_text",
+    "column": "a",
+    "line": 3
+  },
+  {
+    "token": "ὅτ",
+    "classification": "valid_elision",
+    "page": 1461,
+    "scope": "main_text",
+    "column": "a",
+    "line": 18
+  },
+  {
+    "token": "θνητ",
+    "classification": "valid_elision",
+    "page": 1461,
+    "scope": "main_text",
+    "column": "a",
+    "line": 24
+  },
+  {
+    "token": "μάλιστ",
+    "classification": "valid_elision",
+    "page": 1461,
+    "scope": "main_text",
+    "column": "a",
+    "line": 35
+  },
+  {
+    "token": "πάντ",
+    "classification": "valid_elision",
+    "page": 1462,
+    "scope": "main_text",
+    "column": "a",
+    "line": 14
+  }
+]
